@@ -1,0 +1,10 @@
+{
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Medical-Education-Reviewer",
+    "cell": "SovereignWebsite/AgileCell__Education__Knee-VR",
+    "delivery": "SovereignWebsite/AgileCell__Education__Knee-VR"
+  },
+  "branch": "dev",
+  "signing": "bash tools/setup-signing.sh cl-8.knee-vr.med-ed-reviewer@dinis <session URL>, in each clone",
+  "parent": "cl-8.knee-vr.conductor@dinis, https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9"
+}

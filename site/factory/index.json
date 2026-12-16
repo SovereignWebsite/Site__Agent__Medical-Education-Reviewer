@@ -1,5 +1,21 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "sovereignwebsite.github.io/Site__Agent__Medical-Education-Reviewer",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "accounts": [
+        {
+          "account": "cl-8",
+          "agents": [
+            {
+              "agent": "cl-8.knee-vr.med-ed-reviewer@dinis",
+              "role": "knee-vr-med-ed",
+              "path": "dinis-cruz/cl-8/knee-vr-med-ed/agent.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

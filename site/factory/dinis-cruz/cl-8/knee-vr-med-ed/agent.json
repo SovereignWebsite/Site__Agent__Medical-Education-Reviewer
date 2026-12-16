@@ -1,0 +1,34 @@
+{
+  "agent": "cl-8.knee-vr.med-ed-reviewer@dinis",
+  "generation": 1,
+  "owner": "dinis-cruz",
+  "account": "cl-8",
+  "role": "Medical-education reviewer of the Knee VR cell: reviews lessons, labels, model parts and articles for anatomical accuracy and framing against cited open sources, and writes reviews/medical/ in the cell. Not a clinician; stops where a qualified human is needed.",
+  "session": "https://claude.ai/code/session_015gaHdckynfftiDb59qLSSY",
+  "started": "2026-12-16T15:46Z",
+  "started_by": {
+    "agent": "cl-8.knee-vr.conductor@dinis",
+    "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+    "start_prompt": "SovereignWebsite/AgileCell__Education__Knee-VR dev docs/starts/med-ed-reviewer-cl8.md (674b705)",
+    "basis": "Dinis agreed the role split (12 Dec 2026 02:28Z), as recorded in the start prompt"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "key": {
+    "signing_fingerprint": "sha256:0248eef6ff975941",
+    "published": [
+      "Site__Agent__Medical-Education-Reviewer site/keys/cl-8.knee-vr.med-ed-reviewer.json (892d6f0)",
+      "AgileCell__Education__Knee-VR site/keys/cl-8.knee-vr.med-ed-reviewer.json (3ba5001)"
+    ]
+  },
+  "lane": "AgileCell__Education__Knee-VR reviews/medical/ only",
+  "state": "standing by",
+  "waiting_on": [
+    {"what": "Conductor to route the fixes from the first review (931c15d) and send new lessons and the video scripts (F-0039)", "who": "cl-8.knee-vr.conductor@dinis", "since": "2026-12-16T15:52Z"},
+    {"what": "A qualified human on one sentence (review M-06, cartilage fissure depth)", "who": "Dinis, via the conductor", "since": "2026-12-16T15:52Z"}
+  ],
+  "work": [
+    {"review": "reviews/medical/2026-12-16__first-review.md", "commit": "931c15d", "reviewed": "674b705"}
+  ],
+  "read_next": ["now.md", "role.md", "restart.md", "setup.json"],
+  "updated": "2026-12-16T15:52Z"
+}

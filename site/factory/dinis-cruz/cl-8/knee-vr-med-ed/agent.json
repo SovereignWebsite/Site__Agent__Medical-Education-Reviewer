@@ -32,6 +32,11 @@
       "what": "A qualified human on the removed fissure-depth sentence (M-06), only if the cell wants it back",
       "who": "Dinis, via the conductor",
       "since": "2026-12-16T15:52Z"
+    },
+    {
+      "what": "Word to resume pushes to AgileCell__Education__Knee-VR (held while site/CNAME moves to knee-vr.learn.sovereignweb.site, which waits on Dinis)",
+      "who": "cl-8.knee-vr.conductor@dinis",
+      "since": "2026-12-16T16:19Z"
     }
   ],
   "work": [
@@ -62,5 +67,5 @@
     "restart.md",
     "setup.json"
   ],
-  "updated": "2026-12-16T16:13Z"
+  "updated": "2026-12-16T16:19Z"
 }

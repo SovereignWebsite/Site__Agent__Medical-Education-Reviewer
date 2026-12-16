@@ -24,9 +24,9 @@
   "state": "standing by",
   "waiting_on": [
     {
-      "what": "A rendered F-0039 cut or the studio's on-screen text list, to close V-03 and V-04; V4 draft 2 if made",
-      "who": "cl-8.knee-vr.conductor@dinis",
-      "since": "2026-12-16T16:13Z"
+      "what": "V1 narration fix for V-01 (the last open script finding)",
+      "who": "studio lead, via cl-8.knee-vr.conductor@dinis",
+      "since": "2026-12-16T16:55Z"
     },
     {
       "what": "A qualified human on the removed fissure-depth sentence (M-06), only if the cell wants it back",
@@ -59,6 +59,11 @@
       "review": "reviews/medical/2026-12-16__f0039-v4-script.md",
       "commit": "17d705b",
       "reviewed": "0440706 (v4.txt, copy of Site__Factory 5f035c1)"
+    },
+    {
+      "review": "reviews/medical/2026-12-16__f0039-v4-draft2-and-onscreen.md",
+      "commit": "735a641 (local, unpushed: cell push hold)",
+      "reviewed": "Site__Agent__Conductor 752aad2 f0039-for-review/ (v4 draft 2; onscreen.md from Site__Factory 0970984)"
     }
   ],
   "read_next": [
@@ -67,5 +72,5 @@
     "restart.md",
     "setup.json"
   ],
-  "updated": "2026-12-16T16:19Z"
+  "updated": "2026-12-16T16:55Z"
 }

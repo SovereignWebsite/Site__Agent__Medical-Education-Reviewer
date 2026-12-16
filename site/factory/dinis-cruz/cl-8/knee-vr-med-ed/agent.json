@@ -21,14 +21,36 @@
     ]
   },
   "lane": "AgileCell__Education__Knee-VR reviews/medical/ only",
-  "state": "standing by",
+  "state": "blocked on F-0039 scripts (other work done)",
   "waiting_on": [
-    {"what": "Conductor to route the fixes from the first review (931c15d) and send new lessons and the video scripts (F-0039)", "who": "cl-8.knee-vr.conductor@dinis", "since": "2026-12-16T15:52Z"},
-    {"what": "A qualified human on one sentence (review M-06, cartilage fissure depth)", "who": "Dinis, via the conductor", "since": "2026-12-16T15:52Z"}
+    {
+      "what": "F-0039 video scripts (V1, V3, V4 material): attaching SovereignWeb-Site/Site__Factory was refused by this session's permission check; asked the conductor to copy them into the cell (handover/med-ed-reviewer/) or for Dinis to allow the attach",
+      "who": "cl-8.knee-vr.conductor@dinis, or Dinis",
+      "since": "2026-12-16T15:57Z"
+    },
+    {
+      "what": "A qualified human on the removed fissure-depth sentence (M-06), only if the cell wants it back",
+      "who": "Dinis, via the conductor",
+      "since": "2026-12-16T15:52Z"
+    }
   ],
   "work": [
-    {"review": "reviews/medical/2026-12-16__first-review.md", "commit": "931c15d", "reviewed": "674b705"}
+    {
+      "review": "reviews/medical/2026-12-16__first-review.md",
+      "commit": "931c15d",
+      "reviewed": "674b705"
+    },
+    {
+      "review": "reviews/medical/2026-12-16__re-review-1f8fa76.md",
+      "commit": "05ec7bb",
+      "reviewed": "1f8fa76"
+    }
   ],
-  "read_next": ["now.md", "role.md", "restart.md", "setup.json"],
-  "updated": "2026-12-16T15:52Z"
+  "read_next": [
+    "now.md",
+    "role.md",
+    "restart.md",
+    "setup.json"
+  ],
+  "updated": "2026-12-16T15:57Z"
 }

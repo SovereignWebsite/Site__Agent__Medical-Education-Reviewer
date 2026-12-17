@@ -32,11 +32,6 @@
       "what": "A qualified human on the removed fissure-depth sentence (M-06), only if the cell wants it back",
       "who": "Dinis, via the conductor",
       "since": "2026-12-16T15:52Z"
-    },
-    {
-      "what": "Word to resume pushes to AgileCell__Education__Knee-VR (held while site/CNAME moves to knee-vr.learn.sovereignweb.site, which waits on Dinis)",
-      "who": "cl-8.knee-vr.conductor@dinis",
-      "since": "2026-12-16T16:19Z"
     }
   ],
   "work": [
@@ -62,7 +57,7 @@
     },
     {
       "review": "reviews/medical/2026-12-16__f0039-v4-draft2-and-onscreen.md",
-      "commit": "735a641 (local, unpushed: cell push hold)",
+      "commit": "4425f3c (pushed 2026-12-17; was local 735a641)",
       "reviewed": "Site__Agent__Conductor 752aad2 f0039-for-review/ (v4 draft 2; onscreen.md from Site__Factory 0970984)"
     }
   ],
@@ -72,5 +67,6 @@
     "restart.md",
     "setup.json"
   ],
-  "updated": "2026-12-16T16:55Z"
+  "updated": "2026-12-17T15:54Z",
+  "site": "https://knee-vr.learn.sovereignweb.site/"
 }
